@@ -620,17 +620,7 @@ function ViewCartComponent(mainContainer) {
                             <td>${item.price * item.qty}</td>`
       tabel.appendChild(row)
    });
-   // for (let item of product2) {
-   //    let index;
-   //    let tabel1 = document.createElement("tr");
-   //    tabel1.innerHTML = `<tr><td>${Id++}</td><td>${item.title}</td><td>${item.price}</td>
-   //    <td>
-   //       <button onclick="dec()">-</button>
-   //       ${item.qty}
-   //       <button onclick="inc(${index})">+</button>
-   //    </td><td>${item.price * item.qty}</td></tr>`
-   //    tabel.appendChild(tabel1);
-   // }
+   
    containerItems.appendChild(tabel);
    let backButton = document.createElement("button");
    backButton.setAttribute("class", "btn btn-dark");
